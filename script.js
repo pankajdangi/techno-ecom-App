@@ -7,4 +7,7 @@
 // git => manages local repo 
 // github => manages remote repo
 
-
+// commands
+// git init
+// git add script.js // used to add the file into local repo
+// if want to add another file  
